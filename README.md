@@ -30,7 +30,7 @@ The dashboard converts raw HR data into interactive visual reports using **data 
 
 # Dashboard 1: Workforce Overview Dashboard
 
-![Dashboard 1](images/Dashboard2.png)
+![Dashboard 1](Dashboard2.png)
 
 ## Purpose
 
@@ -62,7 +62,7 @@ The Workforce Overview Dashboard provides a complete summary of the organization
 
 # Dashboard 2: Attrition Analysis Dashboard
 
-![Dashboard 2](images/Dashboard1.png)
+![Dashboard 2](Dashboard1.png)
 
 ## Purpose
 
@@ -109,7 +109,7 @@ This dashboard focuses on analyzing the major factors responsible for employee t
 
 # Dashboard 3: Employee Retention & Deep Analysis Dashboard
 
-![Dashboard 3](images/Dashboard3.png)
+![Dashboard 3](Dashboard3.png)
 
 ## Purpose
 
